@@ -1,0 +1,44 @@
+#!/usr/bin/env php
+<?php
+
+declare(strict_types=1);
+
+ini_set('memory_limit', '512M');
+
+require __DIR__ . '/../vendor/autoload.php';
+
+use Dionysopoulos\PuxToKdbx\Command\ConvertCommand;
+use Symfony\Component\Console\Application;
+
+$app = new Application('1pux2kdbx', '1.0.0');
+$app->addCommands(new ConvertCommand());
+$app->setDefaultCommand('convert', true);
+
+try
+{
+	$app->run();
+}
+catch (Throwable $e)
+{
+	fwrite(
+			STDERR, sprintf(
+			"Unhandled exception: %s\n",
+			$e->getMessage()
+	)
+	);
+	fwrite(
+			STDERR, sprintf(
+			"File: %s\n",
+			$e->getFile()
+	)
+	);
+	fwrite(
+			STDERR, sprintf(
+			"Line: %d\n",
+			$e->getLine()
+	)
+	);
+	fwrite(STDERR, "\nStack trace:\n");
+	fwrite(STDERR, $e->getTraceAsString() . "\n");
+	exit(1);
+}

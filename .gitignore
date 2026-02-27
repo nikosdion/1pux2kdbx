@@ -1,0 +1,10 @@
+### Composer
+/vendor/
+
+### PHPUnit
+# Unit tests output cache
+.phpunit.result.cache
+
+### AI assistants
+/.claude
+/.junie

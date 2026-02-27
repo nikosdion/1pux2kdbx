@@ -1,0 +1,6 @@
+<component name="CopyrightManager">
+  <copyright>
+    <option name="notice" value="@package   1pux2kdbx&#10;@copyright Copyright (c) &amp;#36;originalComment.match(&quot;Copyright \(c\) (\d+)&quot;, 1, &quot;-&quot;, &quot;&amp;#36;today.year&quot;)&amp;#36;today.year Nicholas K. Dionysopoulos&#10;@license   https://www.gnu.org/licenses/gpl-3.0.txt GNU General Public License, version 3 or later" />
+    <option name="myName" value="Nicholas" />
+  </copyright>
+</component>
