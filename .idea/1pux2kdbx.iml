@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<module type="WEB_MODULE" version="4">
+  <component name="NewModuleRootManager">
+    <content url="file://$MODULE_DIR$/../1pux2kdbx">
+      <sourceFolder url="file://$MODULE_DIR$/../1pux2kdbx/src" isTestSource="false" packagePrefix="Dionysopoulos\PuxToKdbx\" />
+      <sourceFolder url="file://$MODULE_DIR$/../1pux2kdbx/tests" isTestSource="true" />
+      <sourceFolder url="file://$MODULE_DIR$/../1pux2kdbx/tests" isTestSource="true" packagePrefix="Dionysopoulos\PuxToKdbx\Tests\" />
+      <excludeFolder url="file://$MODULE_DIR$/../1pux2kdbx/vendor/composer" />
+      <excludeFolder url="file://$MODULE_DIR$/../1pux2kdbx/vendor/myclabs/deep-copy" />
+      <excludeFolder url="file://$MODULE_DIR$/../1pux2kdbx/vendor/nikic/php-parser" />
+      <excludeFolder url="file://$MODULE_DIR$/../1pux2kdbx/vendor/phar-io/manifest" />
+      <excludeFolder url="file://$MODULE_DIR$/../1pux2kdbx/vendor/phar-io/version" />
+      <excludeFolder url="file://$MODULE_DIR$/../1pux2kdbx/vendor/phpunit/php-code-coverage" />
+      <excludeFolder url="file://$MODULE_DIR$/../1pux2kdbx/vendor/phpunit/php-file-iterator" />
+      <excludeFolder url="file://$MODULE_DIR$/../1pux2kdbx/vendor/phpunit/php-invoker" />
+      <excludeFolder url="file://$MODULE_DIR$/../1pux2kdbx/vendor/phpunit/php-text-template" />
+      <excludeFolder url="file://$MODULE_DIR$/../1pux2kdbx/vendor/phpunit/php-timer" />
+      <excludeFolder url="file://$MODULE_DIR$/../1pux2kdbx/vendor/phpunit/phpunit" />
+      <excludeFolder url="file://$MODULE_DIR$/../1pux2kdbx/vendor/psr/container" />
+      <excludeFolder url="file://$MODULE_DIR$/../1pux2kdbx/vendor/sebastian/cli-parser" />
+      <excludeFolder url="file://$MODULE_DIR$/../1pux2kdbx/vendor/sebastian/comparator" />
+      <excludeFolder url="file://$MODULE_DIR$/../1pux2kdbx/vendor/sebastian/complexity" />
+      <excludeFolder url="file://$MODULE_DIR$/../1pux2kdbx/vendor/sebastian/diff" />
+      <excludeFolder url="file://$MODULE_DIR$/../1pux2kdbx/vendor/sebastian/environment" />
+      <excludeFolder url="file://$MODULE_DIR$/../1pux2kdbx/vendor/sebastian/exporter" />
+      <excludeFolder url="file://$MODULE_DIR$/../1pux2kdbx/vendor/sebastian/global-state" />
+      <excludeFolder url="file://$MODULE_DIR$/../1pux2kdbx/vendor/sebastian/lines-of-code" />
+      <excludeFolder url="file://$MODULE_DIR$/../1pux2kdbx/vendor/sebastian/object-enumerator" />
+      <excludeFolder url="file://$MODULE_DIR$/../1pux2kdbx/vendor/sebastian/object-reflector" />
+      <excludeFolder url="file://$MODULE_DIR$/../1pux2kdbx/vendor/sebastian/recursion-context" />
+      <excludeFolder url="file://$MODULE_DIR$/../1pux2kdbx/vendor/sebastian/type" />
+      <excludeFolder url="file://$MODULE_DIR$/../1pux2kdbx/vendor/sebastian/version" />
+      <excludeFolder url="file://$MODULE_DIR$/../1pux2kdbx/vendor/staabm/side-effects-detector" />
+      <excludeFolder url="file://$MODULE_DIR$/../1pux2kdbx/vendor/symfony/console" />
+      <excludeFolder url="file://$MODULE_DIR$/../1pux2kdbx/vendor/symfony/deprecation-contracts" />
+      <excludeFolder url="file://$MODULE_DIR$/../1pux2kdbx/vendor/symfony/polyfill-ctype" />
+      <excludeFolder url="file://$MODULE_DIR$/../1pux2kdbx/vendor/symfony/polyfill-intl-grapheme" />
+      <excludeFolder url="file://$MODULE_DIR$/../1pux2kdbx/vendor/symfony/polyfill-intl-normalizer" />
+      <excludeFolder url="file://$MODULE_DIR$/../1pux2kdbx/vendor/symfony/polyfill-mbstring" />
+      <excludeFolder url="file://$MODULE_DIR$/../1pux2kdbx/vendor/symfony/service-contracts" />
+      <excludeFolder url="file://$MODULE_DIR$/../1pux2kdbx/vendor/symfony/string" />
+      <excludeFolder url="file://$MODULE_DIR$/../1pux2kdbx/vendor/theseer/tokenizer" />
+    </content>
+    <orderEntry type="inheritedJdk" />
+    <orderEntry type="sourceFolder" forTests="false" />
+  </component>
+</module>
